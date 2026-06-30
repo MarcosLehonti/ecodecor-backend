@@ -23,6 +23,7 @@ app.use(cors({
     const allowed = [
       'https://ecodecor-three.vercel.app',
       'https://ecodecormrp.vercel.app',
+      'https://ecodecorbol.vercel.app',
     ];
     // Permite cualquier puerto de localhost en desarrollo
     if (!origin || /^http:\/\/localhost:\d+$/.test(origin) || allowed.includes(origin)) {
@@ -40,10 +41,10 @@ app.use(express.json());
 // Rutas
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
-app.use('/api/products',productRoutes);
-app.use('/api/quotations',quotationRoutes);
-app.use('/api/quotation-pdf',quotationPdfRoutes);
-app.use('/api/quotation-email',quotationEmailRoutes);
+app.use('/api/products', productRoutes);
+app.use('/api/quotations', quotationRoutes);
+app.use('/api/quotation-pdf', quotationPdfRoutes);
+app.use('/api/quotation-email', quotationEmailRoutes);
 app.use('/api/inventory-movements', inventoryMovementRoutes);
 app.use('/api/projects', projectRoutes);
 app.use('/api/kpis', kpiRoutes);
